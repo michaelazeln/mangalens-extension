@@ -1,0 +1,105 @@
+{
+ "erase": [
+  {
+   "name": "A two columns, one box",
+   "rect": [
+    642,
+    111,
+    719,
+    573
+   ]
+  },
+  {
+   "name": "B two regions, second box off",
+   "rect": [
+    286,
+    781,
+    366,
+    994
+   ]
+  },
+  {
+   "name": "C sign, box misses the end",
+   "rect": [
+    174,
+    1325,
+    439,
+    1367
+   ]
+  },
+  {
+   "name": "D caption, box misses the last character",
+   "rect": [
+    113,
+    1712,
+    384,
+    1743
+   ]
+  },
+  {
+   "name": "E poster text",
+   "rect": [
+    233,
+    2006,
+    486,
+    2040
+   ]
+  },
+  {
+   "name": "F coloured title, box misses the last character",
+   "rect": [
+    109,
+    2404,
+    381,
+    2462
+   ]
+  }
+ ],
+ "keep": [
+  {
+   "name": "B2 bubble without a region",
+   "rect": [
+    646,
+    870,
+    673,
+    990
+   ]
+  },
+  {
+   "name": "C foliage",
+   "rect": [
+    660,
+    1225,
+    862,
+    1550
+   ]
+  },
+  {
+   "name": "D star",
+   "rect": [
+    542,
+    1704,
+    578,
+    1740
+   ]
+  },
+  {
+   "name": "E doodle",
+   "rect": [
+    395,
+    2065,
+    505,
+    2205
+   ]
+  },
+  {
+   "name": "F sun",
+   "rect": [
+    664,
+    2384,
+    736,
+    2456
+   ]
+  }
+ ]
+}

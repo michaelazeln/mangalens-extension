@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MangaLens</title>
+    <style>
+      @font-face { font-family: "ML Bangers"; src: url("../fonts/Bangers-Regular.woff") format("woff"); }
+      :root { --bg: #1c1e21; --bg2: #24272b; --line: #363a3f; --text: #eceff1; --muted: #a0a8ae; --accent: #127e97; --primary: #2d6bff; --ok: #3ddc84; --warn: #ffb547; }
+      @media (prefers-color-scheme: light) { :root { --bg: #f5f6f7; --bg2: #fff; --line: #d7dbde; --text: #15191c; --muted: #5a636a; } }
+      * { box-sizing: border-box; }
+      body { margin: 0; width: 300px; background: var(--bg); color: var(--text); font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+      header { display: flex; align-items: center; gap: 8px; padding: 14px 16px 10px; border-bottom: 1px solid var(--line); }
+      header b { font: 24px/1 "ML Bangers", Impact, sans-serif; letter-spacing: .03em; }
+      header svg { width: 22px; height: 22px; color: #1ea3c2; }
+      main { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 12px; }
+      .row { display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg2); }
+      .row .t { flex: 1; min-width: 0; }
+      .row .t span { display: block; font-size: 12px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .switch { position: relative; width: 44px; height: 26px; border-radius: 99px; border: 0; background: #464c52; cursor: pointer; padding: 0; flex: none; }
+      .switch::after { content: ""; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; transition: transform .18s; }
+      .switch.on { background: var(--ok); } .switch.on::after { transform: translateX(18px); }
+      .btn { width: 100%; min-height: 42px; border-radius: 11px; border: 1px solid var(--line); background: var(--bg2); color: var(--text); font: 600 14px system-ui, sans-serif; cursor: pointer; }
+      .btn.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+      .btn:disabled { opacity: .45; cursor: default; }
+      #status { font-size: 12.5px; color: var(--muted); }
+      #key.ok::before, #key.warn::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
+      #key.ok::before { background: var(--ok); } #key.warn::before { background: var(--warn); }
+      .foot { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; color: var(--muted); }
+      .link { border: 0; background: none; color: #1ea3c2; cursor: pointer; font: inherit; padding: 0; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10" cy="10" r="6.2" /><path d="M14.6 14.6 L20.5 20.5" /><path d="M7.4 8.6 h5.2 M10 8.6 v4.2" stroke-width="1.9" /></svg>
+      <b>MangaLens</b>
+    </header>
+    <main>
+      <div class="row">
+        <div class="t"><b>Live translation</b><span id="host"></span></div>
+        <button id="live" class="switch" role="switch" aria-checked="false" aria-label="Live translation on this site"></button>
+      </div>
+      <div class="row">
+        <div class="t"><b>Every manga site</b><span>Turn on by itself on comic readers</span></div>
+        <button id="everywhere" class="switch" role="switch" aria-checked="false" aria-label="Live translation on every manga site"></button>
+      </div>
+      <div id="status">Checking this page…</div>
+      <button id="translate" class="btn primary">Translate all images</button>
+      <button id="open" class="btn">Open panel</button>
+      <div class="foot"><span id="key"></span><button id="getkey" class="link">Get a key</button></div>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+MangaLens bundles the following third-party software and fonts.
+
+React and React DOM (https://react.dev) — MIT License, Copyright (c) Meta Platforms, Inc. and affiliates.
+scheduler (part of React) — MIT License, Copyright (c) Meta Platforms, Inc. and affiliates.
+react-icons (https://react-icons.github.io/react-icons) — MIT License, Copyright (c) 2018 kamijin_fanta.
+  Icons from Lucide (https://lucide.dev) — ISC License, Copyright (c) Lucide Contributors.
+
+Fonts (subset from the Google Fonts repository, https://github.com/google/fonts).
+Each font's full license text is in fonts/licenses/.
+  SIL Open Font License 1.1: Comic Neue, Mali, Patrick Hand, Shantell Sans, Kalam, Short Stack,
+    Itim, Caveat Brush, Boogaloo, Bangers, Knewave, Titan One, Potta One, Anton, Sigmar One,
+    Cherry Bomb One, Creepster, Rampart One, Bungee.
+  Apache License 2.0: Luckiest Guy, Permanent Marker, Chewy, Rock Salt.

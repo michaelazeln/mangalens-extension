@@ -1,0 +1,1104 @@
+{
+ "chap01.png": [
+  {
+   "box": [
+    106,
+    110,
+    182,
+    267
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "信じられない",
+   "tr": "I can't believe it."
+  },
+  {
+   "box": [
+    754,
+    125,
+    784,
+    282
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "ありがとう",
+   "tr": "Thank you."
+  },
+  {
+   "box": [
+    102,
+    542,
+    178,
+    699
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "それは秘密だよ",
+   "tr": "That's a secret."
+  },
+  {
+   "box": [
+    561,
+    547,
+    591,
+    704
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "待ってくれ",
+   "tr": "Wait for me!"
+  },
+  {
+   "box": [
+    131,
+    1002,
+    161,
+    1159
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "気をつけて",
+   "tr": "Be careful."
+  },
+  {
+   "box": [
+    736,
+    997,
+    766,
+    1154
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "もう帰ろう",
+   "tr": "Let's go home."
+  },
+  {
+   "box": [
+    80,
+    815,
+    230,
+    845
+   ],
+   "kind": "narration",
+   "src": "次の日の朝",
+   "tr": "The next morning"
+  },
+  {
+   "box": [
+    510,
+    1124,
+    680,
+    1224
+   ],
+   "kind": "sfx",
+   "src": "バン",
+   "tr": "BANG",
+   "angle": -12
+  }
+ ],
+ "chap02.png": [
+  {
+   "box": [
+    109,
+    125,
+    139,
+    282
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "待ってくれ",
+   "tr": "Wait for me!"
+  },
+  {
+   "box": [
+    733,
+    119,
+    763,
+    276
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "気をつけて",
+   "tr": "Be careful."
+  },
+  {
+   "box": [
+    133,
+    554,
+    163,
+    711
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "もう帰ろう",
+   "tr": "Let's go home."
+  },
+  {
+   "box": [
+    547,
+    543,
+    577,
+    700
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "本当なのか",
+   "tr": "Is that true?"
+  },
+  {
+   "box": [
+    105,
+    988,
+    181,
+    1145
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "今日はいい天気だね",
+   "tr": "Nice weather today, huh."
+  },
+  {
+   "box": [
+    707,
+    994,
+    783,
+    1151
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "どこへ行くの",
+   "tr": "Where are you going?"
+  },
+  {
+   "box": [
+    80,
+    815,
+    230,
+    845
+   ],
+   "kind": "narration",
+   "src": "次の日の朝",
+   "tr": "The next morning"
+  },
+  {
+   "box": [
+    502,
+    1117,
+    669,
+    1225
+   ],
+   "kind": "sfx",
+   "src": "ザワ",
+   "tr": "MURMUR",
+   "angle": -12
+  }
+ ],
+ "chap03.png": [
+  {
+   "box": [
+    138,
+    126,
+    168,
+    283
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "本当なのか",
+   "tr": "Is that true?"
+  },
+  {
+   "box": [
+    716,
+    119,
+    792,
+    276
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "今日はいい天気だね",
+   "tr": "Nice weather today, huh."
+  },
+  {
+   "box": [
+    96,
+    543,
+    172,
+    700
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "どこへ行くの",
+   "tr": "Where are you going?"
+  },
+  {
+   "box": [
+    528,
+    545,
+    604,
+    702
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "早くしないと",
+   "tr": "We have to hurry."
+  },
+  {
+   "box": [
+    91,
+    993,
+    167,
+    1150
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "信じられない",
+   "tr": "I can't believe it."
+  },
+  {
+   "box": [
+    754,
+    997,
+    784,
+    1154
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "ありがとう",
+   "tr": "Thank you."
+  },
+  {
+   "box": [
+    80,
+    815,
+    230,
+    845
+   ],
+   "kind": "narration",
+   "src": "次の日の朝",
+   "tr": "The next morning"
+  },
+  {
+   "box": [
+    507,
+    1088,
+    760,
+    1225
+   ],
+   "kind": "sfx",
+   "src": "ゴゴゴ",
+   "tr": "RUMBLE",
+   "angle": -12
+  }
+ ],
+ "chap04.png": [
+  {
+   "box": [
+    111,
+    124,
+    187,
+    281
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "早くしないと",
+   "tr": "We have to hurry."
+  },
+  {
+   "box": [
+    702,
+    113,
+    778,
+    270
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "信じられない",
+   "tr": "I can't believe it."
+  },
+  {
+   "box": [
+    131,
+    556,
+    161,
+    713
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "ありがとう",
+   "tr": "Thank you."
+  },
+  {
+   "box": [
+    539,
+    556,
+    615,
+    713
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "それは秘密だよ",
+   "tr": "That's a secret."
+  },
+  {
+   "box": [
+    115,
+    1001,
+    145,
+    1158
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "待ってくれ",
+   "tr": "Wait for me!"
+  },
+  {
+   "box": [
+    745,
+    994,
+    775,
+    1151
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "気をつけて",
+   "tr": "Be careful."
+  },
+  {
+   "box": [
+    80,
+    815,
+    230,
+    845
+   ],
+   "kind": "narration",
+   "src": "次の日の朝",
+   "tr": "The next morning"
+  },
+  {
+   "box": [
+    517,
+    1094,
+    752,
+    1225
+   ],
+   "kind": "sfx",
+   "src": "ドドド",
+   "tr": "RUMBLE",
+   "angle": -12
+  }
+ ],
+ "chap05.png": [
+  {
+   "box": [
+    82,
+    110,
+    158,
+    267
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "それは秘密だよ",
+   "tr": "That's a secret."
+  },
+  {
+   "box": [
+    750,
+    109,
+    780,
+    266
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "待ってくれ",
+   "tr": "Wait for me!"
+  },
+  {
+   "box": [
+    143,
+    551,
+    173,
+    708
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "気をつけて",
+   "tr": "Be careful."
+  },
+  {
+   "box": [
+    552,
+    551,
+    582,
+    708
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "もう帰ろう",
+   "tr": "Let's go home."
+  },
+  {
+   "box": [
+    108,
+    988,
+    138,
+    1145
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "本当なのか",
+   "tr": "Is that true?"
+  },
+  {
+   "box": [
+    715,
+    999,
+    791,
+    1156
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "今日はいい天気だね",
+   "tr": "Nice weather today, huh."
+  },
+  {
+   "box": [
+    80,
+    815,
+    230,
+    845
+   ],
+   "kind": "narration",
+   "src": "次の日の朝",
+   "tr": "The next morning"
+  },
+  {
+   "box": [
+    510,
+    1124,
+    680,
+    1224
+   ],
+   "kind": "sfx",
+   "src": "バン",
+   "tr": "BANG",
+   "angle": -12
+  }
+ ],
+ "chap06.png": [
+  {
+   "box": [
+    115,
+    119,
+    145,
+    276
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "もう帰ろう",
+   "tr": "Let's go home."
+  },
+  {
+   "box": [
+    764,
+    123,
+    794,
+    280
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "本当なのか",
+   "tr": "Is that true?"
+  },
+  {
+   "box": [
+    94,
+    538,
+    170,
+    695
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "今日はいい天気だね",
+   "tr": "Nice weather today, huh."
+  },
+  {
+   "box": [
+    546,
+    545,
+    622,
+    702
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "どこへ行くの",
+   "tr": "Where are you going?"
+  },
+  {
+   "box": [
+    108,
+    998,
+    184,
+    1155
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "早くしないと",
+   "tr": "We have to hurry."
+  },
+  {
+   "box": [
+    728,
+    1006,
+    804,
+    1163
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "信じられない",
+   "tr": "I can't believe it."
+  },
+  {
+   "box": [
+    80,
+    815,
+    230,
+    845
+   ],
+   "kind": "narration",
+   "src": "次の日の朝",
+   "tr": "The next morning"
+  },
+  {
+   "box": [
+    502,
+    1117,
+    669,
+    1225
+   ],
+   "kind": "sfx",
+   "src": "ザワ",
+   "tr": "MURMUR",
+   "angle": -12
+  }
+ ],
+ "chap07.png": [
+  {
+   "box": [
+    94,
+    109,
+    170,
+    266
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "どこへ行くの",
+   "tr": "Where are you going?"
+  },
+  {
+   "box": [
+    716,
+    117,
+    792,
+    274
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "早くしないと",
+   "tr": "We have to hurry."
+  },
+  {
+   "box": [
+    109,
+    541,
+    185,
+    698
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "信じられない",
+   "tr": "I can't believe it."
+  },
+  {
+   "box": [
+    539,
+    539,
+    569,
+    696
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "ありがとう",
+   "tr": "Thank you."
+  },
+  {
+   "box": [
+    95,
+    1007,
+    171,
+    1164
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "それは秘密だよ",
+   "tr": "That's a secret."
+  },
+  {
+   "box": [
+    744,
+    996,
+    774,
+    1153
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "待ってくれ",
+   "tr": "Wait for me!"
+  },
+  {
+   "box": [
+    80,
+    815,
+    230,
+    845
+   ],
+   "kind": "narration",
+   "src": "次の日の朝",
+   "tr": "The next morning"
+  },
+  {
+   "box": [
+    507,
+    1088,
+    760,
+    1225
+   ],
+   "kind": "sfx",
+   "src": "ゴゴゴ",
+   "tr": "RUMBLE",
+   "angle": -12
+  }
+ ],
+ "chap08.png": [
+  {
+   "box": [
+    118,
+    109,
+    148,
+    266
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "ありがとう",
+   "tr": "Thank you."
+  },
+  {
+   "box": [
+    728,
+    110,
+    804,
+    267
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "それは秘密だよ",
+   "tr": "That's a secret."
+  },
+  {
+   "box": [
+    110,
+    549,
+    140,
+    706
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "待ってくれ",
+   "tr": "Wait for me!"
+  },
+  {
+   "box": [
+    563,
+    545,
+    593,
+    702
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "気をつけて",
+   "tr": "Be careful."
+  },
+  {
+   "box": [
+    143,
+    996,
+    173,
+    1153
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "もう帰ろう",
+   "tr": "Let's go home."
+  },
+  {
+   "box": [
+    733,
+    1004,
+    763,
+    1161
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "本当なのか",
+   "tr": "Is that true?"
+  },
+  {
+   "box": [
+    80,
+    815,
+    230,
+    845
+   ],
+   "kind": "narration",
+   "src": "次の日の朝",
+   "tr": "The next morning"
+  },
+  {
+   "box": [
+    517,
+    1094,
+    752,
+    1225
+   ],
+   "kind": "sfx",
+   "src": "ドドド",
+   "tr": "RUMBLE",
+   "angle": -12
+  }
+ ],
+ "chap09.png": [
+  {
+   "box": [
+    110,
+    125,
+    140,
+    282
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "気をつけて",
+   "tr": "Be careful."
+  },
+  {
+   "box": [
+    765,
+    113,
+    795,
+    270
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "もう帰ろう",
+   "tr": "Let's go home."
+  },
+  {
+   "box": [
+    135,
+    553,
+    165,
+    710
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "本当なのか",
+   "tr": "Is that true?"
+  },
+  {
+   "box": [
+    521,
+    539,
+    597,
+    696
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "今日はいい天気だね",
+   "tr": "Nice weather today, huh."
+  },
+  {
+   "box": [
+    88,
+    990,
+    164,
+    1147
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "どこへ行くの",
+   "tr": "Where are you going?"
+  },
+  {
+   "box": [
+    736,
+    990,
+    812,
+    1147
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "早くしないと",
+   "tr": "We have to hurry."
+  },
+  {
+   "box": [
+    80,
+    815,
+    230,
+    845
+   ],
+   "kind": "narration",
+   "src": "次の日の朝",
+   "tr": "The next morning"
+  },
+  {
+   "box": [
+    510,
+    1124,
+    680,
+    1224
+   ],
+   "kind": "sfx",
+   "src": "バン",
+   "tr": "BANG",
+   "angle": -12
+  }
+ ],
+ "chap10.png": [
+  {
+   "box": [
+    88,
+    114,
+    164,
+    271
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "今日はいい天気だね",
+   "tr": "Nice weather today, huh."
+  },
+  {
+   "box": [
+    735,
+    107,
+    811,
+    264
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "どこへ行くの",
+   "tr": "Where are you going?"
+  },
+  {
+   "box": [
+    108,
+    548,
+    184,
+    705
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "早くしないと",
+   "tr": "We have to hurry."
+  },
+  {
+   "box": [
+    513,
+    556,
+    589,
+    713
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "信じられない",
+   "tr": "I can't believe it."
+  },
+  {
+   "box": [
+    115,
+    994,
+    145,
+    1151
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "ありがとう",
+   "tr": "Thank you."
+  },
+  {
+   "box": [
+    722,
+    1005,
+    798,
+    1162
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "それは秘密だよ",
+   "tr": "That's a secret."
+  },
+  {
+   "box": [
+    80,
+    815,
+    230,
+    845
+   ],
+   "kind": "narration",
+   "src": "次の日の朝",
+   "tr": "The next morning"
+  },
+  {
+   "box": [
+    502,
+    1117,
+    669,
+    1225
+   ],
+   "kind": "sfx",
+   "src": "ザワ",
+   "tr": "MURMUR",
+   "angle": -12
+  }
+ ],
+ "outlined.png": [
+  {
+   "box": [
+    113,
+    146,
+    751,
+    236
+   ],
+   "kind": "narration",
+   "src": "次号、禁断の奥義",
+   "tr": "Next issue: the forbidden technique"
+  },
+  {
+   "box": [
+    153,
+    486,
+    635,
+    576
+   ],
+   "kind": "narration",
+   "src": "最強の小太郎",
+   "tr": "The strongest Kotaro"
+  },
+  {
+   "box": [
+    200,
+    829,
+    550,
+    900
+   ],
+   "kind": "narration",
+   "src": "風が止んだ",
+   "tr": "The wind stopped"
+  },
+  {
+   "box": [
+    240,
+    1180,
+    536,
+    1254
+   ],
+   "kind": "narration",
+   "src": "夜が来る",
+   "tr": "Night is coming"
+  }
+ ],
+ "missed.png": [
+  {
+   "box": [
+    691,
+    111,
+    719,
+    387
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "ちょっと気になって で、どうしたの？",
+   "tr": "Well, I was a bit curious. So, what happened?"
+  },
+  {
+   "box": [
+    338,
+    781,
+    366,
+    994
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "あの子は誰なの",
+   "tr": "Who is that kid?"
+  },
+  {
+   "box": [
+    256,
+    870,
+    284,
+    918
+   ],
+   "kind": "dialogue",
+   "vertical": true,
+   "src": "教えてよ",
+   "tr": "Tell me."
+  },
+  {
+   "box": [
+    174,
+    1325,
+    373,
+    1367
+   ],
+   "kind": "sign",
+   "vertical": false,
+   "src": "青空動物病院",
+   "tr": "Aozora Animal Clinic"
+  },
+  {
+   "box": [
+    113,
+    1712,
+    350,
+    1743
+   ],
+   "kind": "narration",
+   "vertical": false,
+   "src": "その日は雨だった",
+   "tr": "It was raining that day."
+  },
+  {
+   "box": [
+    233,
+    2006,
+    486,
+    2040
+   ],
+   "kind": "sign",
+   "vertical": false,
+   "src": "小動物も診ます",
+   "tr": "We also treat small animals"
+  },
+  {
+   "box": [
+    109,
+    2404,
+    325,
+    2462
+   ],
+   "kind": "title",
+   "vertical": false,
+   "src": "夕焼けの空",
+   "tr": "The sunset sky"
+  }
+ ]
+}
